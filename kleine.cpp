@@ -1,4 +1,4 @@
-﻿
+
 //
 // kleine.cpp : eine kleine klangmusik
 //
@@ -10,6 +10,8 @@
 
 #include "DX7.k"		// klang synth plugin emulating the Yamaha DX7
 #include "PingPong.k"	// klang effect plugin implementing a stereo (ping-pong) delay
+
+//test
 
 int main(int argc, char** argv)
 {
